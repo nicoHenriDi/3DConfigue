@@ -1,0 +1,198 @@
+body {
+  background-color: rgb(1, 1, 29);
+   margin: 0;
+  }
+#bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+ }
+.contenu {
+   position: relative;
+   z-index: 1;
+   width: 25%;
+   margin: 30px;
+  } /* votre contenu passe devant */
+  h2{
+    color: white;
+    margin: 0px;
+  }
+  p{
+    color: white;
+    margin: 1px;
+    opacity: 0.5;
+  }
+  .BottomConteneur{
+    background-color: rgba(13, 12, 68, 0.589);
+    width: 350PX;
+    height: 350px;
+    border-radius: 30PX;
+    border-color: rgba(192, 188, 188, 0.349);
+    border-style: solid;
+    border-width: 1px;
+    position: absolute;
+    bottom: 0;
+    left: 70%;
+    margin-bottom: 20px;
+    backdrop-filter: blur(12px);
+    opacity: 0.9;
+  }
+  .TitleCard{
+    color: white;
+    text-align:left;
+    margin:15px;
+    font-size: 15px;
+  }
+  .CardConteneur{
+    display:grid;
+    place-items: center;
+    grid-template-columns: 1fr 1fr ;  /* 2 colonnes égales */
+    gap: 14px;  
+    flex-wrap:wrap;
+    justify-content: space-between;
+    text-align: center;
+    margin: 20px;
+  }
+  .ConteneurItem{
+    width: 130px;
+    height: 35px;
+  }
+  .Card{
+    background-color: rgba(13, 12, 68, 0.589);
+    border-radius: 11px;
+    border-color: gray;
+    border-style: solid;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    border-width: 1px;
+    width: 100%;
+    height: 100%;
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    opacity: 0.9;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+  }
+  .Card:hover { background: #6ea8ff; color: #0b0f1a; } /* Pour le changement de couleur lorsque la souris passe sur le bouton */
+ 
+ 
+  .ConteneurTitle{
+    margin: 0;
+    padding: 0;
+    margin:15px;
+
+  }
+  .ConteneurBouton{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    height: 50px;
+  }
+  .BoutonEnrobe{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+  }
+  .BoutonItem{
+    width: 80%;
+    height: 80%;
+    /* margin: 12px; */
+    border-radius: 100%;
+  }
+
+#Bouton1{
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 100;
+  color: white;
+  background: rgba(158, 145, 144, 0.863);
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+#Bouton2{
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 100;
+  color: white;
+  background: rgba(153, 28, 153, 0.863);
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+#Bouton3{
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 100;
+  color: white;
+  background: rgba(212, 140, 31, 0.863);
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+#Bouton4{
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 100;
+  color: white;
+  background: rgba(14, 103, 126, 0.863);
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+/* range slider  */
+
+ .slider-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 340px;
+  }
+  #valeur{
+    color: white;
+    font-size: 15px;
+    width: 30px;
+    text-align: center;
+  }
+
+  #slider {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: 1;
+    height: 8px;
+    border-radius: 4px;
+    outline: none;
+    /* --pct est mis à jour par le JS */
+    background: linear-gradient(
+      to right,
+      #4f46e5 0%,
+      #4f46e5 var(--pct, 50%),
+      #e5e7eb var(--pct, 50%),
+      #e5e7eb 100%
+    );
+  }
+
+  /* Curseur (thumb) - Chrome, Safari, Edge */
+  #slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #4f46e5;
+    border: 3px solid #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+  }
+

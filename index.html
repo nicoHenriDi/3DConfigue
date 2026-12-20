@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projet Three.js</title>
+  </head>
+  <body>
+    <canvas id="bg">
+     
+    </canvas>
+
+    <div id="scene">
+       
+      
+     <div class="contenu">
+          <h2>Configurateur 3D</h2>
+          <p>Glissez pour faire tourner l'objet</p>
+      </div>
+      <div class="BottomConteneur">
+          <P class="TitleCard">Forme</p>
+            
+          <div class="CardConteneur" id="barre">
+              <div class="ConteneurItem">
+                  <button class="Card" id="Card1" data-forme="cube">
+                    Cube
+                  </button>
+              </div>
+              <div class="ConteneurItem">
+                  <button class="Card" id="Card2" data-forme="sphere">
+                    Sphère
+                  </button>
+              </div>
+              <div class="ConteneurItem">
+                  <button class="Card" id="Card3" data-forme="cylinder">
+                    Cylindre
+                  </button>
+              </div>
+              <div class="ConteneurItem">
+                  <button class="Card" id="Card4" data-forme="cone">
+                    Cône
+                  </button>
+              </div>
+            </div>
+            
+            <div class="ConteneurTitle">
+              <p class="TitleaCard">Couleur</p>
+            </div>
+            <div class="ConteneurBouton" id="barre-couleurs">
+                <div class="BoutonEnrobe">
+                    <button class="BoutonItem" id="Bouton1" data-couleur="gris"></button>
+                </div>
+                <div class="BoutonEnrobe">
+                    <button class="BoutonItem" id="Bouton2" data-couleur="indigo"></button>
+                </div>
+                <div class="BoutonEnrobe">
+                    <button class="BoutonItem" id="Bouton3" data-couleur="corail"></button>
+                </div>
+                <div class="BoutonEnrobe">
+                    <button class="BoutonItem" id="Bouton4" data-couleur="turquoise"></button>
+                </div>
+                
+            </div>
+            <div class="ConteneurTitle">
+              <p class="TitleaCard">Vitesse de rotation</p>
+            </div>
+            <div class="slider-container">
+              <input type="range" id="slider" min="0" max="100" value="50">
+              <output id="valeur">50</output>
+            </div>
+            
+      </div>
+      </div>
+  </body>
+    <script type="module" src="./src/main.ts"></script>
+</html>
