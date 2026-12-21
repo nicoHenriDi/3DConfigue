@@ -196,3 +196,61 @@ body {
     cursor: pointer;
   }
 
+/* ===== Responsive (à garder à la fin) ===== */
+*, *::before, *::after { box-sizing: border-box; }
+
+.contenu {
+  width: max(25%, 320px);
+  max-width: calc(100% - 32px);
+  margin: clamp(16px, 3vw, 30px);
+}
+.BottomConteneur {
+  width: min(350px, calc(100% - 32px));
+  height: auto;
+  min-height: 350px;
+  left: auto;
+  right: clamp(16px, 3vw, 30px);
+  z-index: 1;
+}
+.CardConteneur { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ConteneurItem { width: 100%; max-width: 150px; min-height: 44px; }
+.ConteneurBouton { width: min(200px, 100%); }
+.BoutonItem { width: auto; height: 80%; aspect-ratio: 1; }
+.slider-container { width: 100%; max-width: 340px; }
+#slider { min-width: 0; }
+
+/* Tablettes et mobiles : tout s'empile */
+@media (max-width: 900px) {
+  .contenu { width: auto; max-width: 600px; margin: 16px; }
+  .BottomConteneur {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: calc(100% - 32px);
+    max-width: 500px;
+    min-height: 0;
+    margin: 24px auto 16px;
+    padding-bottom: 4px;
+  }
+}
+
+/* Petits téléphones */
+@media (max-width: 360px) {
+  .CardConteneur { gap: 8px; margin: 12px; }
+  .Card { font-size: 13px; }
+}
+
+@media (max-width: 600px) {
+  .BottomConteneur {
+    width: calc(100% - 48px);
+    max-width: 300px;
+    border-radius: 20px;
+  }
+  .ConteneurTitle, .TitleCard { margin: 10px 12px; }
+  .TitleCard { font-size: 13px; }
+  .CardConteneur { gap: 8px; margin: 10px 12px; }
+  .ConteneurItem { max-width: none; height: 32px; min-height: 32px; }
+  .Card { font-size: 13px; border-radius: 8px; }
+  .ConteneurBouton { width: 170px; height: 42px; }
+  .slider-container { max-width: 260px; gap: 8px; }
+}
